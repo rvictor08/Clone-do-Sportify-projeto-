@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sportify - Sua música do seu jeito</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Barra lateral esquerda -->
+    <aside class="sidebar">
+      <div class="logo-area">
+        <div class="logo-circle"></div>
+        <span class="logo-text">Sportify</span>
+      </div>
+
+      <nav class="main-nav">
+        <a href="#" class="nav-item active">
+          <span class="nav-icon">🏠</span>
+          <span>Início</span>
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-icon">🔍</span>
+          <span>Buscar</span>
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-icon">📚</span>
+          <span>Sua Biblioteca</span>
+        </a>
+      </nav>
+
+      <div class="secondary-nav">
+        <button class="pill-button">
+          <span class="nav-icon">➕</span>
+          Criar playlist
+        </button>
+        <button class="pill-button">
+          <span class="nav-icon">❤️</span>
+          Músicas curtidas
+        </button>
+      </div>
+
+      <div class="playlists">
+        <p class="playlist-title">Playlists</p>
+        <ul>
+          <li>Som do Raul 🎧</li>
+          <li>Hits do momento</li>
+          <li>Lo-fi pra estudar</li>
+          <li>Treino pesado</li>
+          <li>Clássicos do Rock</li>
+          <li>Foco total</li>
+          <li>Chill & relax</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <button class="small-button">Cookies</button>
+        <button class="small-button">Privacidade</button>
+      </div>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main class="main">
+      <header class="top-bar">
+        <div class="nav-arrows">
+          <button class="circle-btn" aria-label="Voltar">←</button>
+          <button class="circle-btn" aria-label="Avançar">→</button>
+        </div>
+        <div class="user-area">
+          <button class="upgrade-btn">Upgrade Premium</button>
+          <div class="user-pill">
+            <div class="user-avatar">R</div>
+            <span class="user-name">Raul</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="welcome">
+        <h1>Boa noite, Raul 👋</h1>
+        <p class="welcome-sub">
+          Continue exatamente de onde parou. A música não precisa ter pausa.
+        </p>
+      </section>
+
+      <section class="cards-section">
+        <h2>Playlists populares para você</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-img gradient-1"></div>
+            <h3>Descobertas da semana</h3>
+            <p>Músicas escolhidas com base no que você anda ouvindo.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-img gradient-2"></div>
+            <h3>Lo-fi vibes</h3>
+            <p>Beats calmos para estudar, programar e focar.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-img gradient-3"></div>
+            <h3>BR Hits</h3>
+            <p>Os maiores sucessos do Brasil, sempre atualizados.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-img gradient-4"></div>
+            <h3>Treino insano</h3>
+            <p>Energia máxima para você não perder o ritmo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cards-section">
+        <h2>Tocados recentemente</h2>
+        <div class="cards-grid small">
+          <article class="card small-card">
+            <div class="card-img gradient-5"></div>
+            <h3>Foco extremo</h3>
+            <p>90 minutos sem distração.</p>
+          </article>
+
+          <article class="card small-card">
+            <div class="card-img gradient-6"></div>
+            <h3>Clássicos 2000</h3>
+            <p>As músicas que marcaram época.</p>
+          </article>
+
+          <article class="card small-card">
+            <div class="card-img gradient-1"></div>
+            <h3>Soft pop</h3>
+            <p>Leve, calmo e gostoso de ouvir.</p>
+          </article>
+
+          <article class="card small-card">
+            <div class="card-img gradient-2"></div>
+            <h3>Night drive</h3>
+            <p>A trilha sonora da sua madrugada.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Player fixo na parte inferior -->
+  <footer class="player">
+    <div class="player-left">
+      <div class="album-art"></div>
+      <div class="track-info">
+        <span class="track-title">Soft pop vibes</span>
+        <span class="track-artist">Artista desconhecido</span>
+      </div>
+    </div>
+
+    <div class="player-center">
+      <div class="player-controls">
+        <button class="icon-btn" aria-label="Anterior">⏮</button>
+        <button class="icon-btn play-btn" id="playPauseBtn" aria-label="Play/Pause">▶</button>
+        <button class="icon-btn" aria-label="Próxima">⏭</button>
+      </div>
+      <div class="player-progress">
+        <span class="time" id="currentTime">0:00</span>
+        <input type="range" id="progressBar" min="0" max="100" value="0" />
+        <span class="time" id="totalTime">3:25</span>
+      </div>
+    </div>
+
+    <div class="player-right">
+      <span class="volume-icon">🔊</span>
+      <input type="range" id="volumeBar" min="0" max="100" value="80" />
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
